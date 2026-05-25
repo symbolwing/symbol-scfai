@@ -1,0 +1,9 @@
+{
+  "name": "Remix: 与树共生",
+  "description": "A meditative breathing guide featuring generative 3D visuals, spatial audio, and multiple breathing techniques.",
+  "requestFramePermissions": [
+    "camera",
+    "serial"
+  ],
+  "majorCapabilities": []
+}
